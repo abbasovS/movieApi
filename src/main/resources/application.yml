@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    username: postgres
+    password: postgres
+    url: jdbc:postgresql://localhost:5432/moviedb
+    driver-class-name: org.postgresql.Driver
+
+
+  liquibase:
+    enabled: true
+    change-log: classpath:liquibase/changelog-master.yml
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+project:
+  poster: poster/
+
+
+base:
+   url: "http://localhost:8080"
+
